@@ -20,6 +20,231 @@
     <language>en</language>
 
     <item>
+      <title>Aurantium 1.22.0</title>
+      <description><![CDATA[
+        <style>
+          html, body { background:#ffffff; color:#141414; margin:0;
+                       padding:10px 12px; font-family:'Segoe UI', Arial, sans-serif;
+                       font-size:13px; line-height:1.4; }
+          h3 { margin:0 0 8px; font-size:15px; color:#111111; }
+          ul { margin:0; padding-left:20px; }
+          li { margin:4px 0; }
+        </style>
+        <h3>1.22.0</h3>
+        <ul>
+          <li>Aurantium 1.22.0</li>
+          <li>BEFORE YOU UPDATE</li>
+          <li>Your portfolio is converted to a new format the first time you open this version. It is safe to update, but going back to an older version has limits:</li>
+          <li>Portfolio: your holdings are kept as a portfolio called &quot;Main&quot;, with each old position becoming a buy. An older version still shows your active portfolio as a plain list, but it cannot see transactions, fees, dividends, other portfolios or the cost method. If you edit the list in an older version, the new version brings those edits back as a new portfolio called &quot;From older version&quot;.</li>
+          <li>Portfolio files: files saved by this version (.aurantiumportfolio, format 3) cannot be opened by older versions, which say the file was saved by a newer Aurantium. Older files still open here.</li>
+          <li>Watchlists: lists are now shared across the app. An older version keeps each panel&#x27;s symbols but loses list names, sections, flags, notes and custom columns.</li>
+          <li>Alerts: older versions drop the new rule kinds (moving averages, RSI, chart lines, whole-watchlist and list rules) the next time they save, and read a rule with several conditions as its first condition only. A rule aimed at one list becomes an all-lists rule.</li>
+          <li>Chart: older versions drop the new indicators (Profile, Patterns, Fundamentals, your own indicators) and the fixed-range volume profile drawing when they load a layout.</li>
+          <li>Paper Trading: accounts that use margin or trailing stops open read-only in older versions.</li>
+          <li>DCF: notes you write in the DCF tab are dropped by an older version when it saves.</li>
+          <li>Number format: with the format on Automatic and your display currency set to BRL or EUR, figures switch to 1.234,56 the first time you open this version. Change it in Settings if you prefer 1,234.56.</li>
+          <li>Learn mode: if the guide used to open at start-up, you now get a one-time welcome card instead.</li>
+          <li>NEW LOOK</li>
+          <li>Text is one pixel larger across the app, for easier reading on dense screens.</li>
+          <li>One orange is now used everywhere, in both themes. In the light theme, small orange text is dark with an orange bar beside it so it stays readable.</li>
+          <li>Text is smoother by default on Windows, and drop-down arrows are drawn sharp at 125%, 150% and 175% scaling.</li>
+          <li>LEARN MODE (F1)</li>
+          <li>F1 is now a searchable guide with a practice tour for every panel. Tours run on made-up data in their own window and never touch your real portfolio, watchlists or layouts.</li>
+          <li>A welcome card on first run leads into a short basics tour.</li>
+          <li>New Common questions page, a guide to writing your own indicators, and hover text on controls that had none.</li>
+          <li>CHARTS</li>
+          <li>New chart types and tools: Range bars, Kagi and Point and figure with corrected rules, hollow wicks, area fill and per-drawing thickness.</li>
+          <li>17 drawing tools, an object list (Alt+O), drawing shortcuts, named drawings, and double-click to name a trendline.</li>
+          <li>Indicator library grown to dozens of indicators. Indicator changes keep your zoom and can be undone with Ctrl+Z.</li>
+          <li>Scale options (percent, indexed, inverted), linked charts that share the crosshair, interval or range, and saved chart templates.</li>
+          <li>Type a letter on a focused chart to change its symbol, or a digit to change its interval.</li>
+          <li>Fundamentals on the chart: revenue, EPS, margins, P/E and market cap panes, plus P/E, P/S and P/B bands on the price.</li>
+          <li>Volume profile (visible range and per session) and market profile (TPO), plus a fixed-range volume profile drawing. On exchanges without intraday data they are built from daily bars and say so.</li>
+          <li>Patterns: 18 candlestick patterns, support and resistance levels, and a technical summary. It is a tally of readings and never gives advice.</li>
+          <li>Your own indicators: drop a Python file into the indicators folder and it appears in the chart&#x27;s indicator menu. They run off the main window with time limits.</li>
+          <li>Bar replay: press Alt+B or right-click a bar, then play, step and rewind through history with no look-ahead.</li>
+          <li>Alerts from the chart: right-click a trend line, ray or horizontal line to alert on it.</li>
+          <li>Chart Grid: right-click a cell to change, add or remove a chart in place.</li>
+          <li>Seasonality is a new panel (see New panels).</li>
+          <li>COMPANY</li>
+          <li>Financials: views for values, year-over-year % and % of total, a latest-twelve-months column, trend bars, and click a row to chart it.</li>
+          <li>Financials from SEC filings (US-listed companies): pick the source, see the figures as first reported, latest, or as of a date, see revised figures marked, open the source filing from a right-click, and save an Excel model with live formulas.</li>
+          <li>Brazilian companies: statements from the CVM are now the default source, shown in English with the filer&#x27;s own account tree, banks&#x27; own lines included.</li>
+          <li>Projections: switch on a Projection for annual statements (3 to 5 years, marked &quot;P&quot;) with editable assumptions. Balance sheet, cash flow, per-share lines and share counts follow, and banks, insurers and holding companies get a simpler projection. It is the app&#x27;s own estimate and is labelled so.</li>
+          <li>Debt: a maturity ladder from SEC filings and a debt schedule with interest and a Refinance box.</li>
+          <li>Key Metrics: Scores (Piotroski, Beneish, Sloan, Springate, Zmijewski, Altman Z), DuPont, Graham number, Tobin&#x27;s Q and more. Pence-quoted London shares and ADRs no longer show wrong price-based ratios.</li>
+          <li>New Company tabs: DCF (cost of capital, DCF, reverse DCF, sensitivity, and a revenue-driven model for growth companies), Tearsheet (one-page PDF or Word, A4 or Letter, without prices for Brazilian listings), and Filings.</li>
+          <li>Filings: SEC filings list with a plain-text reader, 8-K items and full-text search. Also CVM filings for Brazil (credit shown in the tab), France, annual reports across the EU, and UK companies from Companies House once you add a free key in Settings &gt; API keys.</li>
+          <li>Mouse side buttons go back and forward in the Filings reader.</li>
+          <li>When a refresh fails, lists keep their last figures marked &quot;as of HH:MM&quot; instead of going blank.</li>
+          <li>PORTFOLIO</li>
+          <li>Several portfolios in one place, each with its own transactions (buys, sells, dividends, splits). Cost method is first-in first-out or average cost.</li>
+          <li>Transactions tab, and Import statement for CSV, .xlsx, .xls and the web-page style .xls that Brazilian brokers send, with a preview and Undo.</li>
+          <li>Returns: time-weighted and money-weighted over 1M, 3M, 6M, YTD and 1Y. The Performance line now uses a time-weighted return index.</li>
+          <li>Allocation by sector, country or currency, with a list of the companies in each slice. &quot;and N more&quot; opens the rest in place.</li>
+          <li>New Income tab: dividends actually paid in the last 12 months.</li>
+          <li>Risk: volatility, Sharpe, Sortino, value at risk, tracking error, maximum drawdown, correlation, and factor exposure (market, size, value, momentum, quality, low volatility) for the US-listed part of your book.</li>
+          <li>Typed numbers stay as typed, price starts empty (empty means the current market price), and the add row has an optional &quot;+ Date&quot; toggle.</li>
+          <li>Portfolio opens faster, and Performance on a large book went from about a minute to a couple of seconds in testing.</li>
+          <li>Brazilian quotes: the previous close, and so the day&#x27;s change, is now correct.</li>
+          <li>WATCHLISTS AND ALERTS</li>
+          <li>Named watchlists shared across the app, with sections, six colour flags, notes, and a menu to create, rename, duplicate, delete and reorder lists. Deleting a list can be undone.</li>
+          <li>Column sets on Watchlist and Movers (Overview, Performance, Valuation, Dividends, Profitability), plus your own Custom columns per list.</li>
+          <li>Alerts on moving averages, RSI, percent moves, chart lines, a whole watchlist or one list, and rules with several conditions.</li>
+          <li>Webhook for alerts (off by default): post a short message to an https address you choose. It never includes live prices, and it is the only feature that sends your own data anywhere. Use &quot;Send test&quot; to check it.</li>
+          <li>NEWS</li>
+          <li>Headline tone (off by default): turn it on in Settings &gt; Headline tone to mark headlines +, - or neutral, in English and Portuguese. It is a rough reading of the wording scored on your computer and about one mark in four is wrong. Headlines it cannot read stay blank.</li>
+          <li>Day Brief keeps the tone column when it is on. The Portfolio tick box was removed from the News header.</li>
+          <li>NEW PANELS</li>
+          <li>Seasonality: each year overlaid, or a year-by-month return table.</li>
+          <li>Paper Trading: practise orders on a simulated account (no real money). Optional margin and short selling per account, trailing stops, and every fill is labelled &quot;Simulated&quot;.</li>
+          <li>Economic Calendar: releases from BEA, Eurostat and the UK ONS plus Fed and ECB decision dates, with the actual and prior figure tied to the right period.</li>
+          <li>Country Compare: 38 indicators for 217 economies from the World Bank, ranked or by country.</li>
+          <li>Chart Grid: several charts in one panel.</li>
+          <li>Sector Heatmap gains ETF and crypto views and a choice of size and colour.</li>
+          <li>LANGUAGES</li>
+          <li>Portuguese (Brasil) across the app, including F1 and the guides. Wording follows market use: Watchlist stays in English, &quot;Carteira&quot;, &quot;Resultado&quot;, &quot;Proventos&quot;, &quot;Relatórios&quot;.</li>
+          <li>Spanish added (Settings &gt; Language). Brazilian CVM account names stay in English in Spanish.</li>
+          <li>WORKSPACE AND DOCKING</li>
+          <li>Docking rebuilt: dragging a panel shows one live preview of where it will land, with no buttons, smooth motion that follows the screen refresh, and Ctrl to drop a free window. Works across monitors.</li>
+          <li>F11 maximizes the focused panel and restores it again.</li>
+          <li>Closing and detaching tabs is easier: tab rows scroll with full labels instead of cutting names, and the selected tab has one orange line.</li>
+          <li>Every ticker box searches like the top bar, and a company name of several words works (&quot;banco do brasil&quot;). Unknown symbols are refused with the list kept open.</li>
+          <li>Number format picker in Settings: every panel follows it. Copy, CSV and saved files always keep 1,234.56.</li>
+          <li>A minimised panel window stays minimised when a panel is restored.</li>
+          <li>FIXES</li>
+          <li>Two crashes fixed: symbol search and spreadsheet import.</li>
+          <li>Portfolio Performance lost its first trading day on computers west of the exchange, and was black in the light theme.</li>
+          <li>Drop-downs, tabs and captions no longer cut text mid-word at narrow widths in any language.</li>
+          <li>Tooltips escape special characters. Lists no longer go blank when a source fails.</li>
+          <li>On-screen text no longer names data suppliers; the sources it reads are credited where they are shown.</li>
+          <li>The app now connects directly to public sources: SEC EDGAR, the CVM, Companies House, France&#x27;s info-financiere, filings.xbrl.org, BEA, Eurostat, the ONS and the World Bank.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Wed, 16 Dec 2026 21:50:40 GMT</pubDate>
+      <enclosure
+        url="https://github.com/pedroivorocholi/aurantium/releases/download/v1.22.0/aurantium-setup.exe"
+        sparkle:version="1.22.0"
+        sparkle:os="windows"
+        sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /FORCECLOSEAPPLICATIONS"
+        length="80470173"
+        sparkle:edSignature="CIirLI4XDsx40zXYFRBb5Mv0rAv3brMJB4hDVpAaq7wZBg+E1QQuOnVzEFItAvkqcleV3Ay4Z+seTAK7a/wWBw=="
+        edMetaSignature="ws/fUA2VCQNTwHETBWfCQAP3Qd8Y66r02FhVO/Sm6OGlj/z7smVK1BaIOeSAz6tIuUwUg6rKRjyQ+NqFEt6SAg=="
+        type="application/octet-stream" />
+    </item>
+    <item>
+      <title>Aurantium 1.22.0</title>
+      <description><![CDATA[
+        <style>
+          html, body { background:#ffffff; color:#141414; margin:0;
+                       padding:10px 12px; font-family:'Segoe UI', Arial, sans-serif;
+                       font-size:13px; line-height:1.4; }
+          h3 { margin:0 0 8px; font-size:15px; color:#111111; }
+          ul { margin:0; padding-left:20px; }
+          li { margin:4px 0; }
+        </style>
+        <h3>1.22.0</h3>
+        <ul>
+          <li>Aurantium 1.22.0</li>
+          <li>BEFORE YOU UPDATE</li>
+          <li>Your portfolio is converted to a new format the first time you open this version. It is safe to update, but going back to an older version has limits:</li>
+          <li>Portfolio: your holdings are kept as a portfolio called &quot;Main&quot;, with each old position becoming a buy. An older version still shows your active portfolio as a plain list, but it cannot see transactions, fees, dividends, other portfolios or the cost method. If you edit the list in an older version, the new version brings those edits back as a new portfolio called &quot;From older version&quot;.</li>
+          <li>Portfolio files: files saved by this version (.aurantiumportfolio, format 3) cannot be opened by older versions, which say the file was saved by a newer Aurantium. Older files still open here.</li>
+          <li>Watchlists: lists are now shared across the app. An older version keeps each panel&#x27;s symbols but loses list names, sections, flags, notes and custom columns.</li>
+          <li>Alerts: older versions drop the new rule kinds (moving averages, RSI, chart lines, whole-watchlist and list rules) the next time they save, and read a rule with several conditions as its first condition only. A rule aimed at one list becomes an all-lists rule.</li>
+          <li>Chart: older versions drop the new indicators (Profile, Patterns, Fundamentals, your own indicators) and the fixed-range volume profile drawing when they load a layout.</li>
+          <li>Paper Trading: accounts that use margin or trailing stops open read-only in older versions.</li>
+          <li>DCF: notes you write in the DCF tab are dropped by an older version when it saves.</li>
+          <li>Number format: with the format on Automatic and your display currency set to BRL or EUR, figures switch to 1.234,56 the first time you open this version. Change it in Settings if you prefer 1,234.56.</li>
+          <li>Learn mode: if the guide used to open at start-up, you now get a one-time welcome card instead.</li>
+          <li>NEW LOOK</li>
+          <li>Text is one pixel larger across the app, for easier reading on dense screens.</li>
+          <li>One orange is now used everywhere, in both themes. In the light theme, small orange text is dark with an orange bar beside it so it stays readable.</li>
+          <li>Text is smoother by default on Windows, and drop-down arrows are drawn sharp at 125%, 150% and 175% scaling.</li>
+          <li>LEARN MODE (F1)</li>
+          <li>F1 is now a searchable guide with a practice tour for every panel. Tours run on made-up data in their own window and never touch your real portfolio, watchlists or layouts.</li>
+          <li>A welcome card on first run leads into a short basics tour.</li>
+          <li>New Common questions page, a guide to writing your own indicators, and hover text on controls that had none.</li>
+          <li>CHARTS</li>
+          <li>New chart types and tools: Range bars, Kagi and Point and figure with corrected rules, hollow wicks, area fill and per-drawing thickness.</li>
+          <li>17 drawing tools, an object list (Alt+O), drawing shortcuts, named drawings, and double-click to name a trendline.</li>
+          <li>Indicator library grown to dozens of indicators. Indicator changes keep your zoom and can be undone with Ctrl+Z.</li>
+          <li>Scale options (percent, indexed, inverted), linked charts that share the crosshair, interval or range, and saved chart templates.</li>
+          <li>Type a letter on a focused chart to change its symbol, or a digit to change its interval.</li>
+          <li>Fundamentals on the chart: revenue, EPS, margins, P/E and market cap panes, plus P/E, P/S and P/B bands on the price.</li>
+          <li>Volume profile (visible range and per session) and market profile (TPO), plus a fixed-range volume profile drawing. On exchanges without intraday data they are built from daily bars and say so.</li>
+          <li>Patterns: 18 candlestick patterns, support and resistance levels, and a technical summary. It is a tally of readings and never gives advice.</li>
+          <li>Your own indicators: drop a Python file into the indicators folder and it appears in the chart&#x27;s indicator menu. They run off the main window with time limits.</li>
+          <li>Bar replay: press Alt+B or right-click a bar, then play, step and rewind through history with no look-ahead.</li>
+          <li>Alerts from the chart: right-click a trend line, ray or horizontal line to alert on it.</li>
+          <li>Chart Grid: right-click a cell to change, add or remove a chart in place.</li>
+          <li>Seasonality is a new panel (see New panels).</li>
+          <li>COMPANY</li>
+          <li>Financials: views for values, year-over-year % and % of total, a latest-twelve-months column, trend bars, and click a row to chart it.</li>
+          <li>Financials from SEC filings (US-listed companies): pick the source, see the figures as first reported, latest, or as of a date, see revised figures marked, open the source filing from a right-click, and save an Excel model with live formulas.</li>
+          <li>Brazilian companies: statements from the CVM are now the default source, shown in English with the filer&#x27;s own account tree, banks&#x27; own lines included.</li>
+          <li>Projections: switch on a Projection for annual statements (3 to 5 years, marked &quot;P&quot;) with editable assumptions. Balance sheet, cash flow, per-share lines and share counts follow, and banks, insurers and holding companies get a simpler projection. It is the app&#x27;s own estimate and is labelled so.</li>
+          <li>Debt: a maturity ladder from SEC filings and a debt schedule with interest and a Refinance box.</li>
+          <li>Key Metrics: Scores (Piotroski, Beneish, Sloan, Springate, Zmijewski, Altman Z), DuPont, Graham number, Tobin&#x27;s Q and more. Pence-quoted London shares and ADRs no longer show wrong price-based ratios.</li>
+          <li>New Company tabs: DCF (cost of capital, DCF, reverse DCF, sensitivity, and a revenue-driven model for growth companies), Tearsheet (one-page PDF or Word, A4 or Letter, without prices for Brazilian listings), and Filings.</li>
+          <li>Filings: SEC filings list with a plain-text reader, 8-K items and full-text search. Also CVM filings for Brazil (credit shown in the tab), France, annual reports across the EU, and UK companies from Companies House once you add a free key in Settings &gt; API keys.</li>
+          <li>Mouse side buttons go back and forward in the Filings reader.</li>
+          <li>When a refresh fails, lists keep their last figures marked &quot;as of HH:MM&quot; instead of going blank.</li>
+          <li>PORTFOLIO</li>
+          <li>Several portfolios in one place, each with its own transactions (buys, sells, dividends, splits). Cost method is first-in first-out or average cost.</li>
+          <li>Transactions tab, and Import statement for CSV, .xlsx, .xls and the web-page style .xls that Brazilian brokers send, with a preview and Undo.</li>
+          <li>Returns: time-weighted and money-weighted over 1M, 3M, 6M, YTD and 1Y. The Performance line now uses a time-weighted return index.</li>
+          <li>Allocation by sector, country or currency, with a list of the companies in each slice. &quot;and N more&quot; opens the rest in place.</li>
+          <li>New Income tab: dividends actually paid in the last 12 months.</li>
+          <li>Risk: volatility, Sharpe, Sortino, value at risk, tracking error, maximum drawdown, correlation, and factor exposure (market, size, value, momentum, quality, low volatility) for the US-listed part of your book.</li>
+          <li>Typed numbers stay as typed, price starts empty (empty means the current market price), and the add row has an optional &quot;+ Date&quot; toggle.</li>
+          <li>Portfolio opens faster, and Performance on a large book went from about a minute to a couple of seconds in testing.</li>
+          <li>Brazilian quotes: the previous close, and so the day&#x27;s change, is now correct.</li>
+          <li>WATCHLISTS AND ALERTS</li>
+          <li>Named watchlists shared across the app, with sections, six colour flags, notes, and a menu to create, rename, duplicate, delete and reorder lists. Deleting a list can be undone.</li>
+          <li>Column sets on Watchlist and Movers (Overview, Performance, Valuation, Dividends, Profitability), plus your own Custom columns per list.</li>
+          <li>Alerts on moving averages, RSI, percent moves, chart lines, a whole watchlist or one list, and rules with several conditions.</li>
+          <li>Webhook for alerts (off by default): post a short message to an https address you choose. It never includes live prices, and it is the only feature that sends your own data anywhere. Use &quot;Send test&quot; to check it.</li>
+          <li>NEWS</li>
+          <li>Headline tone (off by default): turn it on in Settings &gt; Headline tone to mark headlines +, - or neutral, in English and Portuguese. It is a rough reading of the wording scored on your computer and about one mark in four is wrong. Headlines it cannot read stay blank.</li>
+          <li>Day Brief keeps the tone column when it is on. The Portfolio tick box was removed from the News header.</li>
+          <li>NEW PANELS</li>
+          <li>Seasonality: each year overlaid, or a year-by-month return table.</li>
+          <li>Paper Trading: practise orders on a simulated account (no real money). Optional margin and short selling per account, trailing stops, and every fill is labelled &quot;Simulated&quot;.</li>
+          <li>Economic Calendar: releases from BEA, Eurostat and the UK ONS plus Fed and ECB decision dates, with the actual and prior figure tied to the right period.</li>
+          <li>Country Compare: 38 indicators for 217 economies from the World Bank, ranked or by country.</li>
+          <li>Chart Grid: several charts in one panel.</li>
+          <li>Sector Heatmap gains ETF and crypto views and a choice of size and colour.</li>
+          <li>LANGUAGES</li>
+          <li>Portuguese (Brasil) across the app, including F1 and the guides. Wording follows market use: Watchlist stays in English, &quot;Carteira&quot;, &quot;Resultado&quot;, &quot;Proventos&quot;, &quot;Relatórios&quot;.</li>
+          <li>Spanish added (Settings &gt; Language). Brazilian CVM account names stay in English in Spanish.</li>
+          <li>WORKSPACE AND DOCKING</li>
+          <li>Docking rebuilt: dragging a panel shows one live preview of where it will land, with no buttons, smooth motion that follows the screen refresh, and Ctrl to drop a free window. Works across monitors.</li>
+          <li>F11 maximizes the focused panel and restores it again.</li>
+          <li>Closing and detaching tabs is easier: tab rows scroll with full labels instead of cutting names, and the selected tab has one orange line.</li>
+          <li>Every ticker box searches like the top bar, and a company name of several words works (&quot;banco do brasil&quot;). Unknown symbols are refused with the list kept open.</li>
+          <li>Number format picker in Settings: every panel follows it. Copy, CSV and saved files always keep 1,234.56.</li>
+          <li>A minimised panel window stays minimised when a panel is restored.</li>
+          <li>FIXES</li>
+          <li>Two crashes fixed: symbol search and spreadsheet import.</li>
+          <li>Portfolio Performance lost its first trading day on computers west of the exchange, and was black in the light theme.</li>
+          <li>Drop-downs, tabs and captions no longer cut text mid-word at narrow widths in any language.</li>
+          <li>Tooltips escape special characters. Lists no longer go blank when a source fails.</li>
+          <li>On-screen text no longer names data suppliers; the sources it reads are credited where they are shown.</li>
+          <li>The app now connects directly to public sources: SEC EDGAR, the CVM, Companies House, France&#x27;s info-financiere, filings.xbrl.org, BEA, Eurostat, the ONS and the World Bank.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Wed, 16 Dec 2026 21:50:40 GMT</pubDate>
+      <enclosure
+        url="https://github.com/pedroivorocholi/aurantium/releases/download/v1.22.0/aurantium-mac.zip"
+        sparkle:version="1.22.0"
+        sparkle:os="macos"
+        length="303292222"
+        sparkle:edSignature="JCdx2MtCKginrlnbg6ff9MuPHnR17PRCrQgNMviKJmVJcTvC3TckmfSfxehSV/qW1wdMOoFuwgV4uwAXVgijDw=="
+        edMetaSignature="qijseSru+G9NGnwvpmS32gG3kmQQM/G1+/F//pk0Yz/pJjFJNmIcl2RsuYfscR1upEStgl5SaHgd5O96StwJAA=="
+        type="application/zip" />
+    </item>
+    <item>
       <title>Aurantium 1.21.3</title>
       <description><![CDATA[
         <style>
