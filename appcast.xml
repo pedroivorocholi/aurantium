@@ -20,6 +20,101 @@
     <language>en</language>
 
     <item>
+      <title>Aurantium 1.23.0</title>
+      <description><![CDATA[
+        <style>
+          html, body { background:#ffffff; color:#141414; margin:0;
+                       padding:10px 12px; font-family:'Segoe UI', Arial, sans-serif;
+                       font-size:13px; line-height:1.4; }
+          h3 { margin:0 0 8px; font-size:15px; color:#111111; }
+          ul { margin:0; padding-left:20px; }
+          li { margin:4px 0; }
+        </style>
+        <h3>1.23.0</h3>
+        <ul>
+          <li>Aurantium 1.23.0</li>
+          <li>NEW</li>
+          <li>Year in review: open it from the Portfolio switcher menu. One card for a calendar year with your time-weighted and money-weighted return, income, realised gain, trades and your best and worst holdings. Save it as an image or copy it. Amounts are hidden by default, so it is safe to share.</li>
+          <li>Update channel: Stable or Beta, next to Check for updates. Beta gets new versions first.</li>
+          <li>Linked panels now give a short, visible flash when they follow a symbol you clicked elsewhere.</li>
+          <li>Settings ▸ Text size: Small, Default, Large or Larger. Applies after a restart.</li>
+          <li>Empty panels now offer one next step, such as Search for a symbol or Add a rule.</li>
+          <li>A Show password tick box in portfolio Export and Import.</li>
+          <li>LOOK</li>
+          <li>Spacing follows one scale everywhere. Menus and popups sit one shade lighter than the panels behind them.</li>
+          <li>Secondary and muted text is easier to read, and red and green were adjusted so every figure stays readable, selected rows included.</li>
+          <li>Panel headers are a little taller and dock tab close buttons are easier to hit.</li>
+          <li>SAFER WITH YOUR DATA</li>
+          <li>A damaged layouts file no longer wipes your named layouts or stops the app from starting. It is kept as a copy and you are told once.</li>
+          <li>Watchlists, Paper Trading and DCF notes keep numbered backups, and two open copies of the app no longer overwrite each other&#x27;s data.</li>
+          <li>Portfolio import refuses impossible rows (zero or negative quantities, absurd dates) and lists what it skipped. Exports are written safely.</li>
+          <li>Alerts no longer fire on old cached prices at launch, and rules this version cannot read are kept.</li>
+          <li>FIXES</li>
+          <li>Hotel and airport Wi-Fi login pages are recognised instead of read as data. Offline watchlists keep their last prices.</li>
+          <li>Copied tables paste safely into Excel.</li>
+          <li>Uninstalling removes the app&#x27;s logs and keys file and keeps your data.</li>
+          <li>A Seasonality column could be cut by a pixel, and a crowded tab row could hide a tab at the left.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Sat, 19 Dec 2026 06:10:32 GMT</pubDate>
+      <enclosure
+        url="https://github.com/pedroivorocholi/aurantium/releases/download/v1.23.0/aurantium-setup.exe"
+        sparkle:version="1.23.0"
+        sparkle:os="windows"
+        sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /FORCECLOSEAPPLICATIONS"
+        length="80573953"
+        sparkle:edSignature="uzrCbY7+cINt3WIxNNTCC31OiHWap3rQQqCFLvuI92UWy+NR2KzX+Ovd3uCvKu0c6uIopm1mBmFKLX/WdtO3AQ=="
+        edMetaSignature="jpNKxLwgX3QIhQtstBG1X9Zz+OjPeCjKoT6NGsJ4ZhhNU94rm+Bp69KpFjRuQ9O4LhrnUdin8/gxuBTPW1E5BQ=="
+        type="application/octet-stream" />
+    </item>
+    <item>
+      <title>Aurantium 1.23.0</title>
+      <description><![CDATA[
+        <style>
+          html, body { background:#ffffff; color:#141414; margin:0;
+                       padding:10px 12px; font-family:'Segoe UI', Arial, sans-serif;
+                       font-size:13px; line-height:1.4; }
+          h3 { margin:0 0 8px; font-size:15px; color:#111111; }
+          ul { margin:0; padding-left:20px; }
+          li { margin:4px 0; }
+        </style>
+        <h3>1.23.0</h3>
+        <ul>
+          <li>Aurantium 1.23.0</li>
+          <li>NEW</li>
+          <li>Year in review: open it from the Portfolio switcher menu. One card for a calendar year with your time-weighted and money-weighted return, income, realised gain, trades and your best and worst holdings. Save it as an image or copy it. Amounts are hidden by default, so it is safe to share.</li>
+          <li>Update channel: Stable or Beta, next to Check for updates. Beta gets new versions first.</li>
+          <li>Linked panels now give a short, visible flash when they follow a symbol you clicked elsewhere.</li>
+          <li>Settings ▸ Text size: Small, Default, Large or Larger. Applies after a restart.</li>
+          <li>Empty panels now offer one next step, such as Search for a symbol or Add a rule.</li>
+          <li>A Show password tick box in portfolio Export and Import.</li>
+          <li>LOOK</li>
+          <li>Spacing follows one scale everywhere. Menus and popups sit one shade lighter than the panels behind them.</li>
+          <li>Secondary and muted text is easier to read, and red and green were adjusted so every figure stays readable, selected rows included.</li>
+          <li>Panel headers are a little taller and dock tab close buttons are easier to hit.</li>
+          <li>SAFER WITH YOUR DATA</li>
+          <li>A damaged layouts file no longer wipes your named layouts or stops the app from starting. It is kept as a copy and you are told once.</li>
+          <li>Watchlists, Paper Trading and DCF notes keep numbered backups, and two open copies of the app no longer overwrite each other&#x27;s data.</li>
+          <li>Portfolio import refuses impossible rows (zero or negative quantities, absurd dates) and lists what it skipped. Exports are written safely.</li>
+          <li>Alerts no longer fire on old cached prices at launch, and rules this version cannot read are kept.</li>
+          <li>FIXES</li>
+          <li>Hotel and airport Wi-Fi login pages are recognised instead of read as data. Offline watchlists keep their last prices.</li>
+          <li>Copied tables paste safely into Excel.</li>
+          <li>Uninstalling removes the app&#x27;s logs and keys file and keeps your data.</li>
+          <li>A Seasonality column could be cut by a pixel, and a crowded tab row could hide a tab at the left.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Sat, 19 Dec 2026 06:10:32 GMT</pubDate>
+      <enclosure
+        url="https://github.com/pedroivorocholi/aurantium/releases/download/v1.23.0/aurantium-mac.zip"
+        sparkle:version="1.23.0"
+        sparkle:os="macos"
+        length="303399743"
+        sparkle:edSignature="qMYa3jSK8V8c0MfcKPDowsKqaABUWyRe33gCQhPVwQkUNIxKTsI805ZGmYrX9a3d1DNztZxHvNF92+xA7HQ9Bw=="
+        edMetaSignature="B9BgEuth67kUc1sFyn5MsNeiquAD0oZqKlURwly3i75u+QiDTD5cc6H5KUz6Uy1tDMkp9c3McExg8ZNGA5f8Dw=="
+        type="application/zip" />
+    </item>
+    <item>
       <title>Aurantium 1.22.0</title>
       <description><![CDATA[
         <style>
